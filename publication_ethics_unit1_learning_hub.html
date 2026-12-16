@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Publication Ethics | Unit 1 Learning Hub</title>
+<style>
+:root{--navy:#14213d;--blue:#3157d5;--teal:#14a89a;--ink:#1e293b;--muted:#64748b;--bg:#f4f7fc;--card:#fff;--line:#e5eaf2;--gold:#f4b942}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+header{background:linear-gradient(120deg,#14213d,#294c9b 70%,#168f9b);color:#fff;padding:22px max(5vw,22px) 30px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}.brand{font-weight:800;letter-spacing:.3px}.tag{border:1px solid #ffffff55;border-radius:30px;padding:6px 12px;font-size:12px}
+.hero{max-width:900px;padding:42px 0 18px}.eyebrow{text-transform:uppercase;letter-spacing:2px;font-size:12px;color:#bde9f0;font-weight:700}.hero h1{font-size:clamp(30px,5vw,52px);line-height:1.12;margin:10px 0}.hero p{color:#e2eaff;max-width:700px;font-size:17px}
+.stats{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.stat{background:#ffffff18;border:1px solid #ffffff30;padding:10px 15px;border-radius:12px;font-size:13px}
+.shell{max-width:1200px;margin:0 auto;padding:25px 22px 60px;display:grid;grid-template-columns:245px 1fr;gap:24px}
+aside{position:sticky;top:16px;align-self:start;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:15px;box-shadow:0 8px 24px #15264a0a}
+aside h3{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:1.3px;margin:8px 10px 12px}
+.nav button{width:100%;text-align:left;background:transparent;border:0;padding:11px 12px;border-radius:10px;color:#475569;font-size:14px;cursor:pointer;margin:2px 0}
+.nav button.active,.nav button:hover{background:#edf2ff;color:var(--blue);font-weight:700}
+.progress-wrap{padding:14px 10px 5px;border-top:1px solid var(--line);margin-top:12px;font-size:12px;color:var(--muted)}
+.track{height:7px;background:#e8edf5;border-radius:10px;overflow:hidden;margin-top:8px}.fill{height:100%;width:0;background:linear-gradient(90deg,var(--blue),var(--teal));transition:.3s}
+main{min-width:0}.panel{display:none;animation:fade .25s ease}.panel.active{display:block}@keyframes fade{from{opacity:.3;transform:translateY(5px)}to{opacity:1;transform:none}}
+.section-head{margin:4px 0 20px}.section-head small{color:var(--blue);font-weight:800;text-transform:uppercase;letter-spacing:1.5px}.section-head h2{font-size:30px;margin:4px 0}.section-head p{color:var(--muted);margin:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:17px;padding:22px;margin-bottom:17px;box-shadow:0 7px 22px #15264a08}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.tile{background:#fff;border:1px solid var(--line);border-radius:15px;padding:18px;transition:.2s}.tile:hover{transform:translateY(-3px);box-shadow:0 10px 24px #15264a12}
+.tile .icon{font-size:25px}.tile h3{margin:8px 0 5px;font-size:17px}.tile p{color:var(--muted);font-size:14px;margin:0}
+.callout{border-left:4px solid var(--teal);background:#eaf9f7;padding:16px 18px;border-radius:0 12px 12px 0;margin:16px 0}
+.definition{font-size:20px;font-weight:650;color:var(--navy)}
+.pill{display:inline-block;background:#edf2ff;color:#3157d5;padding:4px 10px;border-radius:30px;font-size:12px;font-weight:700}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.btn{border:0;border-radius:10px;background:var(--blue);color:#fff;padding:11px 17px;font-weight:700;cursor:pointer}.btn:hover{filter:brightness(.94)}.btn.secondary{background:#eaf0ff;color:var(--blue)}.btn.teal{background:var(--teal)}
+.accordion{border:1px solid var(--line);border-radius:12px;margin:10px 0;overflow:hidden;background:#fff}.accordion button{width:100%;padding:15px 17px;text-align:left;border:0;background:#fff;font-weight:750;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between}.accordion .body{display:none;padding:0 17px 16px;color:var(--muted);font-size:14px}.accordion.open .body{display:block}
+.flip-area{perspective:1000px;max-width:500px;margin:10px auto}.flip{min-height:190px;position:relative;transform-style:preserve-3d;transition:transform .55s;cursor:pointer}.flip.flipped{transform:rotateY(180deg)}.face{position:absolute;inset:0;backface-visibility:hidden;border-radius:17px;padding:28px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;background:linear-gradient(135deg,#1c3670,#4268d8);color:#fff}.face.back{transform:rotateY(180deg);background:linear-gradient(135deg,#087e78,#19b4a2)}.face h3{margin:0 0 10px}.face p{margin:0}
+.quiz-q{padding:18px 0;border-bottom:1px solid var(--line)}.quiz-q:last-child{border:0}.quiz-q h3{font-size:16px;margin:0 0 12px}.option{display:block;border:1px solid var(--line);padding:10px 12px;border-radius:10px;margin:7px 0;cursor:pointer;font-size:14px}.option:hover{background:#f6f8ff}.option input{margin-right:9px;accent-color:var(--blue)}.feedback{font-size:13px;margin-top:8px;font-weight:700}.correct{color:#07866d}.wrong{color:#c24141}
+.result{display:none;background:#edf9f6;border:1px solid #bce8dc;padding:20px;border-radius:14px;margin-top:18px}.result strong{font-size:30px;color:#087e78}
+footer{text-align:center;color:var(--muted);padding:25px;font-size:12px}
+@media(max-width:850px){.shell{grid-template-columns:1fr}aside{position:static}.nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.grid.three{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:540px){.grid,.grid.three{grid-template-columns:1fr}.nav{grid-template-columns:1fr 1fr}.hero{padding-top:28px}.card{padding:17px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="top"><div class="brand">📘 PUBLICATION ETHICS · LEARNING HUB</div><div class="tag">UNIT 1 · PHILOSOPHY AND ETHICS</div></div>
+ <div class="hero"><div class="eyebrow">Learn · Explore · Practise</div><h1>Think ethically.<br>Research responsibly.</h1><p>An interactive learning space to understand philosophy, its branches, ethics, moral philosophy, and the nature of moral judgments and reactions.</p>
+ <div class="stats"><div class="stat">📚 5 learning sections</div><div class="stat">🧠 Interactive activities</div><div class="stat">✍️ 10-mark quiz</div></div></div>
+</header>
+<div class="shell">
+<aside><h3>Unit navigation</h3><nav class="nav">
+<button class="active" data-page="home">⌂ &nbsp; Learning dashboard</button>
+<button data-page="philosophy">01 &nbsp; Introduction to Philosophy</button>
+<button data-page="branches">02 &nbsp; Branches of Philosophy</button>
+<button data-page="ethics">03 &nbsp; Ethics & Moral Philosophy</button>
+<button data-page="judgments">04 &nbsp; Moral Judgments</button>
+<button data-page="activity">✦ &nbsp; Practice activity</button>
+<button data-page="quiz">✓ &nbsp; Unit 1 Quiz</button>
+</nav><div class="progress-wrap">YOUR LEARNING PROGRESS<div id="progressText">0 of 6 sections completed</div><div class="track"><div class="fill" id="progressFill"></div></div></div></aside>
+<main>
+<section class="panel active" id="home">
+ <div class="section-head"><small>Welcome to Unit 1</small><h2>Learning dashboard</h2><p>Start with the concepts, explore examples, and test your understanding.</p></div>
+ <div class="card"><span class="pill">UNIT OVERVIEW</span><h2>Philosophy and Ethics</h2><p>Philosophy encourages us to ask fundamental questions about knowledge, reality, values, and human life. Ethics applies philosophical thinking to questions of right and wrong conduct.</p><div class="callout"><b>Learning outcomes</b><br>After completing this unit, you should be able to define philosophy and ethics, explain the scope and branches of philosophy, and understand moral judgments and reactions.</div><button class="btn" onclick="go('philosophy')">Start learning →</button></div>
+ <div class="grid three"><div class="tile"><div class="icon">💡</div><h3>Philosophy</h3><p>Meaning, nature, concept and scope.</p></div><div class="tile"><div class="icon">🌿</div><h3>Branches</h3><p>Explore major areas of philosophical study.</p></div><div class="tile"><div class="icon">⚖️</div><h3>Ethics</h3><p>Moral principles, judgments and reactions.</p></div></div>
+ <div class="card"><h3>How to use this learning hub</h3><p>Use the left navigation to move between topics. Open the expandable notes, turn the flashcard to revise key terms, complete the practice activity, and submit the quiz to see your score.</p></div>
+</section>
+<section class="panel" id="philosophy">
+ <div class="section-head"><small>Topic 01</small><h2>Introduction to Philosophy</h2><p>Understand the meaning, nature, concept and scope of philosophy.</p></div>
+ <div class="card"><span class="pill">DEFINITION</span><p class="definition">Philosophy is the systematic study of fundamental questions about existence, knowledge, values, reason and human life.</p><p>The word philosophy comes from two Greek words: <b>philo</b> (love) and <b>sophia</b> (wisdom). Therefore, philosophy means “love of wisdom”.</p></div>
+ <h3>Nature of Philosophy</h3><div class="grid"><div class="tile"><h3>🔎 Critical</h3><p>Examines ideas carefully instead of accepting them without question.</p></div><div class="tile"><h3>🧩 Logical</h3><p>Uses reason and clear arguments to understand problems.</p></div><div class="tile"><h3>🌍 Comprehensive</h3><p>Explores broad questions about life, reality and knowledge.</p></div><div class="tile"><h3>❓ Reflective</h3><p>Encourages deep thinking and questioning of assumptions.</p></div></div>
+ <div class="card"><h3>Concept and scope</h3><p>Philosophy is not limited to one subject. It examines basic ideas that influence many fields of study and everyday decisions.</p>
+ <div class="accordion"><button onclick="toggleAcc(this)">Human existence and reality <span>＋</span></button><div class="body">Philosophy asks what exists, what reality means, and what it means to be human.</div></div>
+ <div class="accordion"><button onclick="toggleAcc(this)">Knowledge and truth <span>＋</span></button><div class="body">It investigates how people gain knowledge, how beliefs are justified, and how truth can be understood.</div></div>
+ <div class="accordion"><button onclick="toggleAcc(this)">Values and conduct <span>＋</span></button><div class="body">It considers values, responsibilities, fairness, and how people should act.</div></div>
+ </div><button class="btn teal" onclick="complete('philosophy')">Mark section complete ✓</button>
+</section>
+<section class="panel" id="branches">
+ <div class="section-head"><small>Topic 02</small><h2>Branches of Philosophy</h2><p>Select a card to explore each major branch.</p></div>
+ <div class="grid">
+ <div class="tile"><div class="icon">🌌</div><h3>Metaphysics</h3><p>Studies reality, existence and the fundamental nature of the world.</p><span class="pill">What is real?</span></div>
+ <div class="tile"><div class="icon">🔍</div><h3>Epistemology</h3><p>Studies knowledge, its sources, limits and justification.</p><span class="pill">What can we know?</span></div>
+ <div class="tile"><div class="icon">⚖️</div><h3>Ethics</h3><p>Studies moral values, duties and right or wrong conduct.</p><span class="pill">What should we do?</span></div>
+ <div class="tile"><div class="icon">🧠</div><h3>Logic</h3><p>Studies correct reasoning and the principles of valid arguments.</p><span class="pill">How should we reason?</span></div>
+ <div class="tile"><div class="icon">🎨</div><h3>Aesthetics</h3><p>Studies beauty, art, taste and aesthetic experience.</p><span class="pill">What is beautiful?</span></div>
+ <div class="tile"><div class="icon">📖</div><h3>Political philosophy</h3><p>Examines justice, rights, authority and the organisation of society.</p><span class="pill">What is a just society?</span></div>
+ </div>
+ <div class="callout"><b>Remember:</b> Ethics is one of the major branches of philosophy. It focuses on moral values and human conduct.</div>
+ <button class="btn teal" onclick="complete('branches')">Mark section complete ✓</button>
+</section>
+<section class="panel" id="ethics">
+ <div class="section-head"><small>Topic 03</small><h2>Ethics and Moral Philosophy</h2><p>Learn how ethical thinking guides individual and professional conduct.</p></div>
+ <div class="card"><span class="pill">DEFINITION OF ETHICS</span><p class="definition">Ethics is the branch of philosophy that studies moral principles and helps us distinguish right actions from wrong actions.</p><p>It guides individuals in making responsible decisions and treating others fairly.</p></div>
+ <h3>Key ideas in ethics</h3><div class="grid">
+ <div class="tile"><h3>Honesty</h3><p>Being truthful and presenting information accurately.</p></div><div class="tile"><h3>Integrity</h3><p>Following moral principles even when no one is watching.</p></div><div class="tile"><h3>Fairness</h3><p>Treating people impartially and avoiding unjust bias.</p></div><div class="tile"><h3>Responsibility</h3><p>Accepting the consequences of one's decisions and actions.</p></div>
+ </div>
+ <div class="card"><h3>What is moral philosophy?</h3><p>Moral philosophy is the systematic study of questions about good and bad, right and wrong, duties, values and the principles that guide human behaviour.</p><div class="callout"><b>Research example:</b> A researcher who reports results honestly, acknowledges other authors and avoids data manipulation is applying ethical principles.</div></div>
+ <button class="btn teal" onclick="complete('ethics')">Mark section complete ✓</button>
+</section>
+<section class="panel" id="judgments">
+ <div class="section-head"><small>Topic 04</small><h2>Moral Judgments and Reactions</h2><p>Understand how people evaluate actions and respond to ethical situations.</p></div>
+ <div class="card"><h3>Nature of moral judgments</h3><p>A moral judgment is an evaluation of an action, decision or behaviour as right or wrong, good or bad, fair or unfair.</p><p>Such judgments are influenced by moral principles, values, duties, intentions and the possible effects of actions.</p></div>
+ <div class="grid"><div class="tile"><h3>🧭 Values</h3><p>Beliefs about what is important, desirable and worthwhile.</p></div><div class="tile"><h3>📏 Principles</h3><p>Standards used to evaluate actions and decisions.</p></div><div class="tile"><h3>🎯 Intentions</h3><p>The purpose or reason behind an action.</p></div><div class="tile"><h3>🌱 Consequences</h3><p>The effects an action may have on others.</p></div></div>
+ <div class="card"><h3>Moral reactions</h3><p>Moral reactions are emotional or behavioural responses to actions that people consider right or wrong.</p><div class="accordion"><button onclick="toggleAcc(this)">Approval and appreciation <span>＋</span></button><div class="body">People may appreciate honesty, kindness, fairness and responsible behaviour.</div></div><div class="accordion"><button onclick="toggleAcc(this)">Disapproval and criticism <span>＋</span></button><div class="body">People may criticise cheating, dishonesty, discrimination or misuse of others' work.</div></div><div class="accordion"><button onclick="toggleAcc(this)">Guilt and remorse <span>＋</span></button><div class="body">A person may feel guilt or regret after recognising that their action has caused harm or violated a moral principle.</div></div></div>
+ <button class="btn teal" onclick="complete('judgments')">Mark section complete ✓</button>
+</section>
+<section class="panel" id="activity">
+ <div class="section-head"><small>Revision activity</small><h2>Test your understanding</h2><p>Tap the flashcard to reveal the explanation.</p></div>
+ <div class="card"><div class="flip-area"><div class="flip" id="flash" onclick="this.classList.toggle('flipped')"><div class="face"><h3 id="flashTerm">What is Philosophy?</h3><p>Click to reveal the answer ↻</p></div><div class="face back"><h3>Answer</h3><p id="flashAnswer">The systematic study of fundamental questions about existence, knowledge, values and reason.</p></div></div></div><div class="actions" style="justify-content:center"><button class="btn secondary" onclick="changeCard(-1)">← Previous</button><button class="btn" onclick="changeCard(1)">Next card →</button></div></div>
+ <div class="card"><h3>Ethical situation</h3><p>You are preparing a research assignment and find a paragraph written by another author that perfectly explains your topic. What is the most ethical action?</p><div id="scenarioOptions"><label class="option"><input type="radio" name="scenario" value="0"> Copy it without mentioning the author.</label><label class="option"><input type="radio" name="scenario" value="1"> Use it with proper citation and acknowledgment.</label><label class="option"><input type="radio" name="scenario" value="2"> Change a few words and present it as your own.</label></div><button class="btn" onclick="checkScenario()">Check my answer</button><p id="scenarioFeedback" class="feedback"></p></div>
+ <button class="btn teal" onclick="complete('activity')">Mark activity complete ✓</button>
+</section>
+<section class="panel" id="quiz">
+ <div class="section-head"><small>Assessment</small><h2>Unit 1 knowledge check</h2><p>10 multiple-choice questions · 1 mark each · Select one answer per question.</p></div>
+ <div class="card"><div id="quizForm"></div><button class="btn" onclick="submitQuiz()">Submit answers</button><button class="btn secondary" onclick="resetQuiz()">Reset quiz</button><div class="result" id="quizResult"><div>Your score</div><strong id="scoreText">0/10</strong><p id="scoreMessage"></p><div id="answerReview"></div></div></div>
+</section>
+</main></div>
+<footer>Publication Ethics · Unit 1: Philosophy and Ethics · Interactive learning resource</footer>
+<script>
+const pages=['home','philosophy','branches','ethics','judgments','activity','quiz'];
+const completed=new Set();
+function go(id){document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('active',p.id===id));document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===id));window.scrollTo({top:0,behavior:'smooth'})}
+document.querySelectorAll('.nav button').forEach(b=>b.addEventListener('click',()=>go(b.dataset.page)));
+function complete(id){completed.add(id);updateProgress();const b=document.querySelector(`[data-page="${id}"]`);if(b&&!b.textContent.includes('✓'))b.textContent+=' ✓'}
+function updateProgress(){document.getElementById('progressText').textContent=`${completed.size} of 6 sections completed`;document.getElementById('progressFill').style.width=(completed.size/6*100)+'%'}
+function toggleAcc(btn){btn.parentElement.classList.toggle('open');btn.querySelector('span').textContent=btn.parentElement.classList.contains('open')?'−':'＋'}
+const cards=[
+['What is Philosophy?','The systematic study of fundamental questions about existence, knowledge, values and reason.'],
+['What is Ethics?','The branch of philosophy that studies moral principles and right or wrong conduct.'],
+['What is Epistemology?','The branch of philosophy concerned with knowledge, its sources and its limits.'],
+['What is Metaphysics?','The branch of philosophy that studies reality and existence.'],
+['What is a Moral Judgment?','An evaluation of an action or behaviour as right or wrong, good or bad.'],
+['What is Logic?','The branch of philosophy that studies correct reasoning and valid arguments.']
+];let cardIndex=0;
+function changeCard(d){cardIndex=(cardIndex+d+cards.length)%cards.length;document.getElementById('flash').classList.remove('flipped');document.getElementById('flashTerm').textContent=cards[cardIndex][0];document.getElementById('flashAnswer').textContent=cards[cardIndex][1]}
+function checkScenario(){let v=document.querySelector('input[name="scenario"]:checked');let f=document.getElementById('scenarioFeedback');if(!v){f.textContent='Please select an option first.';f.className='feedback wrong';return}f.textContent=v.value==='1'?'Well done! Proper acknowledgment respects the original author and research integrity.':'Try again. Ethical academic work gives proper credit to the original author.';f.className='feedback '+(v.value==='1'?'correct':'wrong')}
+const quiz=[
+['The word philosophy is derived from which language?',['Greek','Latin','French','Sanskrit'],0,'The term comes from the Greek words philo and sophia.'],
+['What does the word philosophy mean?',['Love of wisdom','Study of nature','Love of science','Study of society'],0,'Philo means love and sophia means wisdom.'],
+['Which branch studies the nature of reality?',['Logic','Metaphysics','Ethics','Aesthetics'],1,'Metaphysics examines existence and reality.'],
+['Which branch studies the nature and sources of knowledge?',['Ethics','Aesthetics','Epistemology','Logic'],2,'Epistemology is the philosophical study of knowledge.'],
+['Which branch studies right and wrong conduct?',['Metaphysics','Ethics','Logic','Aesthetics'],1,'Ethics examines moral values and conduct.'],
+['Which branch focuses on valid reasoning?',['Logic','Aesthetics','Ethics','Epistemology'],0,'Logic studies principles of correct reasoning.'],
+['Ethics is also known as which subject?',['Natural philosophy','Moral philosophy','Political science','Aesthetics'],1,'Ethics is commonly described as moral philosophy.'],
+['A moral judgment evaluates an action mainly in terms of:',['Its cost','Its popularity','Right and wrong','Its difficulty'],2,'Moral judgments assess actions using moral standards.'],
+['Which is an example of an ethical value?',['Deception','Dishonesty','Integrity','Fraud'],2,'Integrity means acting according to honest moral principles.'],
+['Which is an example of a moral reaction?',['Feeling remorse after wrongdoing','Measuring temperature','Solving an equation','Recording attendance'],0,'Remorse is an emotional response to recognising a moral mistake.']
+];
+function renderQuiz(){let root=document.getElementById('quizForm');root.innerHTML='';quiz.forEach((q,i)=>{let d=document.createElement('div');d.className='quiz-q';d.innerHTML=`<h3>${i+1}. ${q[0]}</h3>`+q[1].map((o,j)=>`<label class="option"><input type="radio" name="q${i}" value="${j}"> ${String.fromCharCode(65+j)}. ${o}</label>`).join('')+`<div class="feedback" id="fb${i}"></div>`;root.appendChild(d)})}
+function submitQuiz(){let score=0,answered=0,review='';quiz.forEach((q,i)=>{let sel=document.querySelector(`input[name="q${i}"]:checked`);let fb=document.getElementById('fb'+i);document.querySelectorAll(`input[name="q${i}"]`).forEach(x=>x.disabled=true);if(sel){answered++;if(+sel.value===q[2]){score++;fb.textContent='Correct! '+q[3];fb.className='feedback correct'}else{fb.textContent='Not quite. Correct answer: '+q[1][q[2]]+'. '+q[3];fb.className='feedback wrong'}}else{fb.textContent='Not answered. Correct answer: '+q[1][q[2]]+'.';fb.className='feedback wrong'}});let r=document.getElementById('quizResult');r.style.display='block';document.getElementById('scoreText').textContent=score+'/10';document.getElementById('scoreMessage').textContent=`You answered ${answered} of 10 questions. Percentage: ${score*10}%.`;document.getElementById('answerReview').textContent=score>=8?'Excellent work!':score>=5?'Good effort. Review the explanations and try again.':'Keep practising. Revisit the learning sections and retake the quiz.';r.scrollIntoView({behavior:'smooth',block:'center'});complete('quiz')}
+function resetQuiz(){renderQuiz();document.getElementById('quizResult').style.display='none'}
+renderQuiz();
+</script>
+</body>
+</html>
